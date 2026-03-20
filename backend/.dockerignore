@@ -1,0 +1,12 @@
+__pycache__
+.venv
+.venv_gpu
+.git
+.gitignore
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+pytest_cache
+test/
+vids/

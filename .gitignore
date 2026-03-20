@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+**/node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+.venv_gpu/
+venv/
+env/
+**/dist/
+dist/
+
+# Environment variables
+.env
+**/.env
+
+# Large files (exceed GitHub 100MB limit)
+*.pt
+*.pth
+*.pkl
+models/
+vids/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
